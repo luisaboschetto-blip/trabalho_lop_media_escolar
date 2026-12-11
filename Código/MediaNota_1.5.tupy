@@ -1,0 +1,32 @@
+#Variaveis
+
+inteiro falta
+real nota1
+real nota2
+real nota3
+real media
+
+#Leitura das faltas
+
+escrever ("Digite a quantidade de faltas do aluno")
+ler (falta)
+enquanto falta < 0: 
+    ler (falta)
+    escrever ("Faltas não pode ser menor que zero e deve conter apenas numeros inteiros")   
+se falta > 20:
+   escrever ("Reprovado devido a quantidade de faltas: ", falta) 
+senão: 
+    #Leitura das notas
+    escrever ("Digite as notas 1,2 e 3 respectivamente")
+    ler (nota1,nota2,nota3)
+    enquanto nota1 <0.0 ou nota1 > 10.0 ou nota2 <0.0 ou nota2 > 10.0 ou nota3 < 0.0 ou nota3 > 10.0:
+        escrever ("Nota nao pode ser menor que 0, maior que 10 e deve conter apenas numeros")
+        ler (nota1,nota2,nota3)
+    media <- (nota1 + nota2 + nota3) /3.0
+    #Verificar estado do aluno
+    se media >= 7.0:  
+        escrever ("Aprovado com a media de: ", media)
+    senao se media < 5.0:
+        escrever ("Reprovado com a media de: ", media)
+    senao:
+        escrever ("Recuperação com a media de: ", media)

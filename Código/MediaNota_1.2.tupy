@@ -1,0 +1,27 @@
+#Variaveis
+
+inteiro falta
+real nota1
+real nota2
+real nota3
+real media
+
+#Leitura das faltas
+
+ler (falta)
+enquanto falta < 0: 
+    ler (falta)
+    escrever ("Falta não pode ser menor que zero")   
+se falta > 20:
+   escrever ("Reprovado por falta") 
+#Leitura das notas
+ler (nota1,nota2,nota3)
+media <- (nota1 + nota2 + nota3) /3.0
+
+#Verificar estado do aluno
+se media >= 7.0:  
+    escrever ("Aprovado")
+senao se media < 5.0:
+    escrever ("Reprovado")
+senao:
+    escrever ("Recuperação")

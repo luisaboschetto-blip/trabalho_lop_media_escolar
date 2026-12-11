@@ -1,0 +1,19 @@
+#Variaveis
+
+real nota1
+real nota2
+real nota3
+inteiro falta
+
+#Leitura das notas e falta
+ler (falta, nota1, nota2, nota3)
+
+#Verificar estado do aluno
+se falta > 20:
+escrever ("Reprovado por falta")
+senao se (nota1 + nota2 + nota3) / 3.0 >= 7.0:
+escrever ("Aprovado")
+senao se (nota1 + nota2 + nota3) / 3.0 < 5.0:
+escrever ("Reprovado")
+senao:
+escrever ("Recuperação")
